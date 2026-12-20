@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "childes-age-effects: code for 'Do age effects in child language replicate across corpora?'"
+abstract: "Code for a study of five English CHILDES corpora: which of 10 measures of child speech change with age (RQ1), whether age effects replicate between corpora (RQ2), and whether a neural MLU norm learns child development or the differences between its training corpora (RQ3). CHILDES data are not included."
+authors:
+  - family-names: "Al Kubaisi"
+    given-names: "Emma"
+    affiliation: "Department of Linguistics, Stockholm University"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - CHILDES
+  - child language
+  - mean length of utterance
+  - replication

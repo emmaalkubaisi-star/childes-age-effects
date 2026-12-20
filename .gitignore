@@ -1,0 +1,36 @@
+# Only the code goes to GitHub. Everything else in this folder stays on your own computer: the CHILDES data
+# (TrainingData, TestData, Excluded), KIDEVAL's files (KidEval), the private key of the child codes (Private), the
+# results (Results), and the papers, notes and old versions. See README.md.
+# To share one more file or folder, add a line '!/name' (a folder: '!/name/') under the list below.
+
+# Everything at the top of the folder is left out ...
+/*
+
+# ... except these
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/requirements.txt
+!/main-*.py
+!/common/
+!/init/
+!/rq1/
+!/rq2/
+!/rq3/
+!/Checks/
+!/tools/
+
+# Never, also not inside the folders above: data, results, saved AIs, the private key, Python's cache
+*.cha
+*.cut
+*.xls
+*.xlsx
+*.pdf
+*.pt
+*.log
+child_codes*
+Private/
+__pycache__/
+*.pyc
+.Rhistory
