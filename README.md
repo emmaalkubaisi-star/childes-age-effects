@@ -142,3 +142,31 @@ names in publications.
 
 MIT (see `LICENSE`). The licence covers the code only, not the CHILDES data or KIDEVAL's files: those stay under
 TalkBank's rules (see "Using the data").
+
+### References of the corpora
+
+| Corpus | Used in | Reference | DOI |
+|---|---|---|---|
+| Champaign | RQ1, RQ2, RQ3 training | Hadley et al. (2014) | https://doi.org/10.21415/RE7A-2P42 |
+| Garvey | RQ1, RQ2 | Garvey & Hogan (1973) | https://doi.org/10.21415/T56W2N |
+| Gleason | RQ1, RQ2 | Masur & Gleason (1980) | https://doi.org/10.21415/T5101R |
+| Manchester | RQ1, RQ2, RQ3 training | Theakston et al. (2001) | https://doi.org/10.21415/T54G6D |
+| Wells | RQ1, RQ2 | Wells & French (1980); Wells (1981) | https://doi.org/10.21415/T5T60K |
+| Belfast | RQ3 test | Wilson & Henry (1998) | https://doi.org/10.21415/T5VG79 |
+| Howe | RQ3 test | Howe (1981) | https://doi.org/10.21415/T5BP4K |
+| MPI-EVA-Manchester | RQ3 test | Lieven et al. (2009) | https://doi.org/10.21415/T5DW48 |
+| Tommerdahl | RQ3 test | Tommerdahl & Kilpatrick (2013) | https://doi.org/10.21415/T51885 |
+
+CHILDES: MacWhinney (2000). CHILDES is supported by NICHD grant HD082736.
+
+- Garvey, C., & Hogan, R. (1973). Social speech and social interaction: Egocentrism revisited. *Child Development, 44*(3), 562–568.
+- Hadley, P. A., Rispoli, M., Holt, J. K., Fitzgerald, C., & Bahnsen, A. (2014). Growth of finiteness in the third year of life: Replication and predictive validity. *Journal of Speech, Language, and Hearing Research, 57*(3), 887–900. https://doi.org/10.1044/2013_JSLHR-L-13-0008
+- Howe, C. (1981). *Acquiring language in a conversational context.* Academic Press.
+- Lieven, E., Salomo, D., & Tomasello, M. (2009). Two-year-old children's production of multiword utterances: A usage-based analysis. *Cognitive Linguistics, 20*(3), 481–507. https://doi.org/10.1515/COGL.2009.022
+- MacWhinney, B. (2000). *The CHILDES project: Tools for analyzing talk* (3rd ed., Vols. 1–2). Lawrence Erlbaum Associates.
+- Masur, E. F., & Gleason, J. B. (1980). Parent–child interaction and the acquisition of lexical information during play. *Developmental Psychology, 16*(5), 404–409.
+- Theakston, A. L., Lieven, E. V. M., Pine, J. M., & Rowland, C. F. (2001). The role of performance limitations in the acquisition of verb-argument structure: An alternative account. *Journal of Child Language, 28*(1), 127–152.
+- Tommerdahl, J., & Kilpatrick, C. (2013). Analysing frequency and temporal reliability of children's morphosyntactic production in spontaneous language samples of varying lengths. *Child Language Teaching and Therapy, 29*(2), 171–183. https://doi.org/10.1177/0265659012459528
+- Wells, C. G. (1981). *Learning through interaction: The study of language development.* Cambridge University Press.
+- Wells, G., & French, P. (1980). *Language in the transition from home to school: Final report to the Nuffield Foundation.* University of Bristol. ERIC ED206405.
+- Wilson, J., & Henry, A. (1998). Parameter setting within a socially realistic linguistics. *Language in Society, 27*, 1–21.
