@@ -143,7 +143,7 @@ names in publications.
 MIT (see `LICENSE`). The licence covers the code only, not the CHILDES data or KIDEVAL's files: those stay under
 TalkBank's rules (see "Using the data").
 
-### References of the corpora
+## References of the corpora
 
 | Corpus | Used in | Reference | DOI |
 |---|---|---|---|
